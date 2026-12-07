@@ -850,8 +850,10 @@ export interface PosStatusDTO {
   merchantName: string | null
   connectedAt: string | null
   accessTokenExpiresAt: string | null
-  /** True when the refresh token itself has expired — owner must reconnect. */
+  /** True when the stored token no longer works: it expired, or the vendor rejected it. */
   needsReconnect: boolean
+  /** 'merchant': a token from the merchant's own Clover dashboard, renewed by the studio. Absent on older services. */
+  tokenSource?: 'oauth' | 'merchant'
   config: Required<PosConfigDTO>
   providers: Array<{ id: 'clover' | 'square' | 'toast'; label: string; configured: boolean }>
 }
