@@ -29,6 +29,8 @@ export const CHANGELOG: ChangelogEntry[] = [
       { tag: 'Improved', text: 'Change your name, tagline, description, contact details or favicon in the dashboard and all of the above follows. Adding a custom domain points your sitemap at it with your next site update.' },
       { tag: 'New', text: 'Restaurants can deliver. Offer pickup, delivery or both from Ordering settings, with a delivery fee, a minimum order and your delivery area. Delivery orders take an address at checkout, print it on the kitchen ticket, and email the customer when the order is on its way.' },
       { tag: 'Improved', text: 'Shops choose pickup, shipping or both with one setting instead of two switches, and checkout only shows the options you offer.' },
+      { tag: 'New', text: 'Import your inventory. Drop an Excel or CSV file on the Shop page, confirm which column is the name, price, SKU and category, preview what will be created, and import the lot. Section headings in the sheet become categories, prices in your currency are picked out of multi-currency lists, and re-importing matches products by SKU.' },
+      { tag: 'New', text: 'Restaurants can get every online order by text. Switch on the live order queue in Ordering settings, invite your kitchen phones, and each new order arrives with the pickup time, the customer, the items and the total. Staff text OUT to step away and IN to come back.' },
     ],
   },
   {
