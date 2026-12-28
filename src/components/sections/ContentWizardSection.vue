@@ -684,9 +684,9 @@ const photoGuide = computed(() => {
               <input v-model="form.email" type="email" class="wiz__input" placeholder="hello@yourbusiness.com" />
             </label>
             <label class="wiz__field wiz__field--full">
-              <span class="wiz__label">Google Maps embed URL <em>(optional)</em></span>
+              <span class="wiz__label">Google Maps link <em>(optional)</em></span>
               <input v-model="form.mapEmbedUrl" type="url" class="wiz__input" placeholder="https://www.google.com/maps?q=..." />
-              <span class="wiz__hint">From Google Maps: Share → Embed a map → copy the src URL inside the iframe tag.</span>
+              <span class="wiz__hint">Leave this blank and the map shows your street address. To pick the exact view, use Share → Embed a map in Google Maps and paste the code here.</span>
             </label>
           </div>
 
